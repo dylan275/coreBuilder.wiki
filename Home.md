@@ -1,4 +1,5 @@
 coreBuilder is a tool for creating XML stand-off markup, particularly efficient for TEI documents. This wiki help you to use this tool and its features.
+
 This application was first developed by [@raffazizzi](https://github.com/raffazizzi). The first version of the application can be found [here](https://github.com/raffazizzi/coreBuilder).
 
 1. [Setting stand off elements](https://github.com/raffazizzi/coreBuilder/wiki/Setting-stand-off-elements) on [@raffazizzi](https://github.com/raffazizzi)'s coreBuilder wiki.

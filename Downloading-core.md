@@ -1,0 +1,1 @@
+Click on the Download button on the top right of the core to download the core. You can download it in XML, PDF or HTML.

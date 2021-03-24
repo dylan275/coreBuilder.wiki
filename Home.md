@@ -10,6 +10,6 @@ This application was first developed by [@raffazizzi](https://github.com/raffazi
 
 3. Adding XML files
 
-4. [Creating a new stand off entry](https://github.com/dylan275/coreBuilder/wiki/Adding-XML-files)
+4. [Creating a new stand off entry](https://github.com/dylan275/coreBuilder/wiki/Creating-a-new-stand-off-entry)
 
 5. [Downloading core](https://github.com/dylan275/coreBuilder/wiki/Downloading-core)

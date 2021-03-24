@@ -11,4 +11,4 @@ This application was first developed by [@raffazizzi](https://github.com/raffazi
 
 4. Creating a new stand off entry
 
-5. Downloading core
+5. [Downloading core}(https://github.com/dylan275/coreBuilder/wiki/Downloading-core)

@@ -5,10 +5,10 @@ This application was first developed by [@raffazizzi](https://github.com/raffazi
 
 **Please notice that only the Apparatus entry mode allows you to use the `lemma` element.**
 
-2. Visualisations
+2. [Visualizations](https://github.com/dylan275/coreBuilder/wiki/Visualizations)
 
-3. [Adding XML files](https://github.com/dylan275/coreBuilder/wiki/Adding-XML-files)
+3. Adding XML files
 
-4. Creating a new stand off entry
+4. [Creating a new stand off entry](https://github.com/dylan275/coreBuilder/wiki/Adding-XML-files)
 
 5. [Downloading core](https://github.com/dylan275/coreBuilder/wiki/Downloading-core)
